@@ -1,0 +1,5 @@
+#node Module Folder 
+node_modules
+
+#and env file 
+.env

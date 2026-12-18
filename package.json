@@ -1,0 +1,20 @@
+{
+  "name": "osmtrip-backend",
+  "version": "1.0.0",
+  "description": "Reviews API for OsmTrip (Express + MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node Server.js",
+    "dev": "node --watch Server.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "mongoose": "^9.13.6"
+  }
+}
